@@ -1,0 +1,29 @@
+# 📄 1️⃣ 2D T1-Weighted CE MRI Images Classification with Hybrid Channel Attention Block Enhanced VGG-16 and MobileNet
+
+**Conference:** IEEE KHI-HTC 2024
+
+### 🔬 Professional Description:
+
+This research presents a hybrid deep learning framework for brain tumor classification using 2D T1-weighted contrast-enhanced MRI images. The proposed model integrates a Hybrid Channel Attention Block (HCAB) into pre-trained CNN architectures, specifically VGG-16 and MobileNet, to enhance feature discrimination and spatial relevance.
+
+The study focuses on improving classification accuracy by refining feature extraction through attention mechanisms that prioritize diagnostically significant regions within MRI scans. Extensive experimentation demonstrates improved performance metrics compared to baseline architectures, highlighting the effectiveness of attention-guided learning in medical image classification.
+
+This work contributes to the advancement of AI-assisted diagnostic systems by providing a computationally efficient and mathematically optimized approach suitable for real-world clinical applications.
+
+---
+
+# 📄 2️⃣ Enhanced Cross-Modality MRI Segmentation Using Dilated Convolutions and Multi-Scale Gradient Map
+
+**Conference:** ICSEC 2024
+
+### 🔬 Professional Description:
+
+This study introduces an advanced deep learning framework for cross-modality MRI segmentation, integrating dilated convolutions with a multi-scale gradient map enhancement strategy. The proposed architecture is designed to address spatial resolution limitations and contextual feature learning challenges in multimodal medical imaging.
+
+Dilated convolutions enable broader receptive fields without increasing computational complexity, while the multi-scale gradient map enhances boundary detection and fine structural details. The framework improves segmentation precision, particularly in heterogeneous tumor regions where accurate delineation is critical for clinical decision-making.
+
+The results demonstrate superior segmentation performance across multiple evaluation metrics, reinforcing the importance of multi-scale contextual modeling in medical image analysis.
+
+This research supports the development of robust, generalizable AI models for automated medical diagnostics and treatment planning systems.
+
+---
