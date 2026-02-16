@@ -1,8 +1,8 @@
-# 📄 1️⃣ 2D T1-Weighted CE MRI Images Classification with Hybrid Channel Attention Block Enhanced VGG-16 and MobileNet
+📄 1️⃣ 2D T1-Weighted CE MRI Images Classification with Hybrid Channel Attention Block Enhanced VGG-16 and MobileNet
 
-**Conference:** IEEE KHI-HTC 2024
+Conference: IEEE KHI-HTC 2024
 
-### 🔬 Professional Description:
+🔬 Professional Description:
 
 This research presents a hybrid deep learning framework for brain tumor classification using 2D T1-weighted contrast-enhanced MRI images. The proposed model integrates a Hybrid Channel Attention Block (HCAB) into pre-trained CNN architectures, specifically VGG-16 and MobileNet, to enhance feature discrimination and spatial relevance.
 
@@ -10,13 +10,11 @@ The study focuses on improving classification accuracy by refining feature extra
 
 This work contributes to the advancement of AI-assisted diagnostic systems by providing a computationally efficient and mathematically optimized approach suitable for real-world clinical applications.
 
----
+📄 2️⃣ Enhanced Cross-Modality MRI Segmentation Using Dilated Convolutions and Multi-Scale Gradient Map
 
-# 📄 2️⃣ Enhanced Cross-Modality MRI Segmentation Using Dilated Convolutions and Multi-Scale Gradient Map
+Conference: ICSEC 2024
 
-**Conference:** ICSEC 2024
-
-### 🔬 Professional Description:
+🔬 Professional Description:
 
 This study introduces an advanced deep learning framework for cross-modality MRI segmentation, integrating dilated convolutions with a multi-scale gradient map enhancement strategy. The proposed architecture is designed to address spatial resolution limitations and contextual feature learning challenges in multimodal medical imaging.
 
@@ -26,4 +24,4 @@ The results demonstrate superior segmentation performance across multiple evalua
 
 This research supports the development of robust, generalizable AI models for automated medical diagnostics and treatment planning systems.
 
----
+
